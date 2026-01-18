@@ -47,10 +47,11 @@ class MicroEventDetector:
                                                 btype='high', 
                                                 fs=self.sampling_rate)
         
-        # Band-pass filter for vibration detection (15-25 Hz)
-        self.bpf_b, self.bpf_a = signal.butter(4, [15, 25], 
-                                                btype='band', 
-                                                fs=self.sampling_rate)
+        # Band-pass filter for vibration detection (15-24 Hz)
+        nyquist = self.sampling_rate / 2  # Nyquist frequency
+        low_cutoff = 15 / nyquist  # Normalize by Nyquist frequency
+        high_cutoff = 24 / nyquist  # Slightly below Nyquist frequency
+        self.bpf_b, self.bpf_a = signal.butter(4, [low_cutoff, high_cutoff], btype='bandpass')
     
     def preprocess_signal(self, signal_data, filter_type='lowpass'):
         """

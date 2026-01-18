@@ -1,0 +1,37 @@
+[
+  {
+    "event_type": "MICRO_BRAKE",
+    "timestamp": 5.02,
+    "duration_ms": 80.0,
+    "severity": 0.5374717157896142,
+    "segment_id": "mock_segment"
+  },
+  {
+    "event_type": "MICRO_ACCELERATION",
+    "timestamp": 10.02,
+    "duration_ms": 140.0,
+    "severity": 0.593159433180141,
+    "segment_id": "mock_segment"
+  },
+  {
+    "event_type": "MICRO_BRAKE",
+    "timestamp": 20.0,
+    "duration_ms": 120.0,
+    "severity": 0.7360452743693702,
+    "segment_id": "mock_segment"
+  },
+  {
+    "event_type": "MICRO_BRAKE",
+    "timestamp": 45.02,
+    "duration_ms": 80.0,
+    "severity": 0.38970866868913256,
+    "segment_id": "mock_segment"
+  },
+  {
+    "event_type": "MICRO_ACCELERATION",
+    "timestamp": 50.02,
+    "duration_ms": 140.0,
+    "severity": 0.7374569698375204,
+    "segment_id": "mock_segment"
+  }
+]
